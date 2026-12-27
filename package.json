@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.188.0",
+    "vite": "^6.4.6"
+  },
+  "name": "vanta",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test",
+    "offline": "npm run build && node standalone.js"
+  },
+  "description": "Interactive 3D model storefront built with React and Three.js"
+}
